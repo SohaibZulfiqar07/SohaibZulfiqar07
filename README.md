@@ -19,7 +19,7 @@
 ```python
 sohaib = {
     "name":        "Muhammad Sohaib Zulfiqar",
-    "location":    "Rawalpindi, Pakistan 🇵🇰",
+    "location":    "Islamabad, Pakistan 🇵🇰",
     "focus":       ["AI Engineering", "MLOps", "Quantitative Finance", "Systems Design"],
     "building":    "Automated B2B lead-gen pipelines + ML production systems",
     "interests":   ["LLM Orchestration", "Medical AI", "M&A Analytics", "C++ Systems"],
